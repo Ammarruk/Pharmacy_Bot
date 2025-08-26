@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>{{ client_name }} Chatbot</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="chat-wrapper">
+  <div class="chat-header">🤖 {{ client_name }} Assistant</div>
+  <div class="chat-box" id="chat-box"></div>
+  <div class="input-area">
+    <input type="text" id="message" placeholder="Type your message..." autofocus />
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

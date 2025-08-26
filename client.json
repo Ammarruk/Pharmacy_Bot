@@ -1,0 +1,28 @@
+{
+  "client_name": "Apollo Pharmacy",
+  "website": "https://www.apollopharmacy.in/",
+  "business_type": "Pharmacy & Healthcare",
+  "about": "Apollo Pharmacy is a subsidiary of Apollo Hospitals, the largest and first-ever Omni-Channel Pharmacy network in Asia with over 5500 outlets across India. It delivers to 19000+ pin codes and is accredited with International Quality Certification. Apollo offers 24/7 service, doorstep delivery, and has over 70,000 products including medicines, OTC, FMCG, and Apollo branded products.",
+  "services": [
+    "Medicines",
+    "Health Supplements",
+    "Personal Care",
+    "Healthcare Devices",
+    "Doctor Consultation",
+    "Online Ordering",
+    "24/7 Customer Support"
+  ],
+  "faqs": {
+    "What are your timings?": "We are open 24/7 online at apollopharmacy.in",
+    "Do you deliver medicines?": "Yes, Apollo provides doorstep delivery across 19000+ pin codes.",
+    "Do you have prescription medicines?": "Yes, prescription upload is available.",
+    "How can I track my order?": "Login to your account on Apollo Pharmacy website to track your order.",
+    "Do you sell health supplements?": "Yes, Apollo has a wide range of vitamins and health supplements.",
+    "Do you provide doctor consultation?": "Yes, online doctor consultation is available through Apollo.",
+    "Are Apollo branded products available?": "Yes, Apollo Pharmacy has over 400 Apollo branded products in health, food, and personal care.",
+    "Do you operate in rural areas?": "Yes, Apollo delivers to 19000+ pin codes including semi-urban and rural regions.",
+    "Is customer support available at night?": "Yes, customer support is available 24/7.",
+    "What kind of products do you sell?": "We sell medicines, OTC products, supplements, baby care, personal care, skincare, healthcare devices, and FMCG products."
+  },
+  "chatbot_goal": "Answer pharmacy FAQs and assist customers in finding products and services."
+}
